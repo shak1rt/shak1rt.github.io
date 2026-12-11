@@ -85,6 +85,74 @@
   .links a:hover{border-color:var(--bg)}
   @media(max-width:700px){.contact{padding:40px 24px}}
 
+  /* hero actions */
+  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:28px}
+  .hero-actions .card-link{margin-top:0}
+  .btn-ielts{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px;transition:transform .2s,background .2s}
+  .btn-ielts:hover{transform:translateY(-2px);background:var(--accent)}
+  .btn-ielts .pill{font-family:"JetBrains Mono",monospace;font-size:12px;background:var(--accent);color:#fff;border-radius:999px;padding:3px 9px}
+  .btn-ielts:hover .pill{background:#fff;color:var(--accent)}
+
+  /* ielts */
+  .ielts{background:var(--accent);color:#fff;border-radius:24px;padding:40px;position:relative;overflow:hidden}
+  .ielts::after{content:"12";position:absolute;right:-10px;bottom:-60px;font-family:Unbounded;font-weight:800;font-size:260px;line-height:1;color:rgba(255,255,255,.1);pointer-events:none}
+  .ielts .label{color:#dfe5ff}
+  .ielts h2{font-size:clamp(30px,5vw,48px);margin:10px 0 14px;position:relative;z-index:1}
+  .ielts p{color:#e8ecff;max-width:560px;position:relative;z-index:1}
+  .ielts-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:26px 0 30px;position:relative;z-index:1}
+  @media(max-width:700px){.ielts-cols{grid-template-columns:1fr}.ielts{padding:30px 22px}}
+  .ielts-cols h4{font-family:"JetBrains Mono",monospace;font-size:13px;font-weight:500;color:#dfe5ff;margin-bottom:10px;letter-spacing:.04em}
+  .ielts-cols ol{list-style:none;display:grid;gap:6px}
+  .ielts-cols li{font-size:15px;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:6px;display:flex;gap:10px}
+  .ielts-cols li b{font-family:"JetBrains Mono",monospace;font-weight:500;opacity:.7}
+  .ielts-btns{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+  .ielts-btns a{text-decoration:none;font-weight:700;padding:15px 26px;border-radius:999px;transition:transform .2s}
+  .ielts-btns a:hover{transform:scale(1.04)}
+  .ielts-btns .primary{background:#fff;color:var(--accent)}
+  .ielts-btns .ghost{border:2px solid #fff;color:#fff}
+
+  /* content / reels */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
+  @media(max-width:700px){.stats{grid-template-columns:1fr}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .stat .num{font-family:Unbounded;font-weight:800;font-size:clamp(30px,4vw,40px);color:var(--accent);line-height:1.1}
+  .stat p{font-size:14px;color:var(--muted);margin-top:6px}
+  .accounts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:700px){.accounts{grid-template-columns:1fr}}
+  .acc{border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:10px;color:#fff;text-decoration:none;background:linear-gradient(135deg,#ff7a45 0%,#e1306c 50%,#833ab4 100%)}
+  .acc.dark{background:var(--ink);color:var(--bg)}
+  .acc h3{font-size:22px}
+  .acc p{font-size:15px;opacity:.9}
+  .acc ul{list-style:none;display:grid;gap:6px;font-size:15px}
+  .acc ul li::before{content:"▸ ";opacity:.7}
+  .acc .label{color:rgba(255,255,255,.75)}
+  .acc .go{font-weight:700;margin-top:auto}
+  .reels{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:700px){.reels{grid-template-columns:1fr}}
+  .reel{aspect-ratio:9/12;border-radius:16px;background:var(--ink);color:var(--bg);padding:20px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;position:relative;overflow:hidden;transition:transform .2s}
+  .reel:hover{transform:translateY(-3px)}
+  .reel .play{width:46px;height:46px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:16px}
+  .reel .views{font-family:Unbounded;font-weight:800;font-size:28px}
+  .reel p{font-size:14px;color:#bdb8ab}
+  .reel-embed{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .reel-embed iframe{width:100%;height:620px;border:0;display:block}
+  .reel-embed a{padding:12px 16px;font-weight:700;text-decoration:none;border-top:1px solid var(--line);font-size:14px}
+  .reel-embed a:hover{color:var(--accent)}
+  .todo{background:#ffe27a;color:#141414;padding:0 4px;border-radius:4px}
+
+  /* hobby */
+  .hobby{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+  .hobby h3{font-size:clamp(24px,3.4vw,32px);margin-bottom:12px}
+  .hobby > p{color:#3b3935;max-width:620px}
+  .built{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+  @media(max-width:700px){.built{grid-template-columns:1fr}}
+  .built div{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg)}
+  .built b{display:block;font-family:Unbounded;font-size:15px;margin-bottom:4px}
+  .built span{font-size:14px;color:var(--muted)}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:22px;font-family:"JetBrains Mono",monospace;font-size:13px}
+  .flow span{background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 14px}
+  .flow i{font-style:normal;color:var(--muted)}
+
   footer{padding:0 0 40px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between}
 
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
@@ -98,8 +166,11 @@
     <a class="brand" href="#top">@shak1rt</a>
     <ul>
       <li><a href="#about">о себе</a></li>
+      <li><a href="#ielts">IELTS</a></li>
+      <li><a href="#content">контент</a></li>
       <li><a href="#cases">кейсы</a></li>
       <li><a href="#projects">проекты</a></li>
+      <li><a href="#hobby">хобби</a></li>
       <li><a href="#edu">учёба</a></li>
       <li><a href="#card">контакты</a></li>
     </ul>
@@ -117,7 +188,10 @@
 
   </div>
 
-  <a class="card-link" href="#card">Визитка →</a>
+  <div class="hero-actions">
+    <a class="btn-ielts" href="files/IELTS_Writing_Portfolio.pdf" target="_blank" rel="noopener">12 эссе IELTS Writing <span class="pill">PDF</span></a>
+    <a class="card-link" href="#card">Визитка →</a>
+  </div>
 </header>
 
 <main class="wrap">
@@ -150,6 +224,84 @@
         <span>Презентации</span>
         <span>Публичные выступления</span>
         <span>Репетиторство по математике</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal" id="ielts">
+    <div class="ielts">
+      <div class="label">ielts academic writing · портфолио</div>
+      <h2>12 эссе за весь период подготовки</h2>
+      <p>Все письменные работы, которые я написал, готовясь к IELTS: 6 заданий Task 1 (графики, таблицы, процессы, карты) и 6 эссе Task 2 разных типов. Каждая работа идёт с условием и моим ответом.</p>
+      <div class="ielts-cols">
+        <div>
+          <h4>task 1 · описание данных</h4>
+          <ol>
+            <li><b>01</b>Line graph</li>
+            <li><b>02</b>Bar chart</li>
+            <li><b>03</b>Pie charts</li>
+            <li><b>04</b>Table</li>
+            <li><b>05</b>Process diagram</li>
+            <li><b>06</b>Maps</li>
+          </ol>
+        </div>
+        <div>
+          <h4>task 2 · эссе</h4>
+          <ol>
+            <li><b>07</b>Opinion essay</li>
+            <li><b>08</b>Discussion essay</li>
+            <li><b>09</b>Advantages and disadvantages</li>
+            <li><b>10</b>Problem and solution</li>
+            <li><b>11</b>Two-part question</li>
+            <li><b>12</b>Positive or negative development</li>
+          </ol>
+        </div>
+      </div>
+      <div class="ielts-btns">
+        <a class="primary" href="files/IELTS_Writing_Portfolio.pdf" target="_blank" rel="noopener">Открыть все 12 эссе →</a>
+        <a class="ghost" href="files/IELTS_Writing_Portfolio.docx" download>Скачать .docx</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal" id="content">
+    <div class="row">
+      <div class="label">контент</div>
+      <div>
+        <p class="big" style="margin-bottom:26px">Сам снимаю и монтирую Reels для личного Instagram и для <em>AI SAPA</em>. Несколько роликов <em>стрельнули на тысячи просмотров</em> без рекламного бюджета.</p>
+        <div class="stats">
+          <div class="stat"><div class="num">1000+</div><p>просмотров у залетевших рилсов, без рекламы</p></div>
+          <div class="stat"><div class="num">100%</div><p>сам: идея, сценарий, съёмка и монтаж</p></div>
+          <div class="stat"><div class="num">2</div><p>аккаунта: личный бренд и продукт</p></div>
+        </div>
+        <div class="accounts">
+          <a class="acc" href="https://www.instagram.com/shak1rt/" target="_blank" rel="noopener">
+            <div class="label">личный instagram</div>
+            <h3>@shak1rt</h3>
+            <ul>
+              <li>Reels про учёбу, AI и студенческую жизнь</li>
+              <li>Идея, съёмка и монтаж полностью сам</li>
+              <li>Рилсы с тысячами просмотров</li>
+            </ul>
+            <div class="go">Смотреть профиль →</div>
+          </a>
+          <a class="acc dark" href="https://www.instagram.com/aisapa_kz/" target="_blank" rel="noopener">
+            <div class="label" style="color:#8d887c">instagram продукта</div>
+            <h3>@aisapa_kz</h3>
+            <ul>
+              <li>Короткие Reels 15–30 сек на казахском и русском</li>
+              <li>Темы: поступление в НИШ, БИЛ, РФМШ и задачи по математике</li>
+              <li>Цель: родители сами пишут и приходят на платформу</li>
+            </ul>
+            <div class="go">Смотреть профиль →</div>
+          </a>
+        </div>
+        <div class="label" style="margin:28px 0 12px">рилсы, которые залетели</div>
+        <div class="reels">
+          <div class="reel-embed"><iframe src="https://www.instagram.com/reel/DgvJ_wAtF-Y/embed" loading="lazy" allowtransparency="true" scrolling="no" title="Reel 1"></iframe><a href="https://www.instagram.com/reel/DgvJ_wAtF-Y/" target="_blank" rel="noopener">Открыть в Instagram →</a></div>
+          <div class="reel-embed"><iframe src="https://www.instagram.com/reel/DgxlhSltbqp/embed" loading="lazy" allowtransparency="true" scrolling="no" title="Reel 2"></iframe><a href="https://www.instagram.com/reel/DgxlhSltbqp/" target="_blank" rel="noopener">Открыть в Instagram →</a></div>
+        </div>
+      </div>
       </div>
     </div>
   </section>
@@ -201,7 +353,8 @@
         <a class="proj alt" href="https://aisapa.kz/" target="_blank" rel="noopener">
           <div class="label">стартап · edtech</div>
           <h3>AI SAPA</h3>
-          <p>Онлайн-платформа: математика самостоятельно или с репетитором. Подготовка к НИШ, БИЛ, РФМШ.</p>
+          <p>Онлайн-платформа по математике для 1–6 классов: самостоятельно или с репетитором. Подготовка к НИШ, БИЛ и РФМШ с 3 класса. Диагностика уровня, адаптивные упражнения, математические игры и отчёты о прогрессе для родителей.</p>
+          <p style="color:#fff">Собрал платформу сам с помощью вайбкодинга.</p>
           <p style="color:#fff;font-weight:700">aisapa.kz →</p>
         </a>
         <div class="proj">
@@ -219,6 +372,26 @@
           <h3>Профориентация</h3>
           <p>Рассказываю школьникам и студентам о навыках будущего и об AI.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal" id="hobby">
+    <div class="row">
+      <div class="label">хобби</div>
+      <div class="hobby">
+        <div class="label">вайбкодинг</div>
+        <h3>AI SAPA я собрал вайбкодингом</h3>
+        <p>Я не классический программист: я формулирую задачу, а код пишу вместе с AI. Так с нуля появилась целая образовательная платформа, от идеи до работающего сайта, которым пользуются дети и родители.</p>
+        <div class="built">
+          <div><b>Платформа AI SAPA</b><span>Сайт с уроками по математике для 1–6 классов и подготовкой к НИШ, БИЛ, РФМШ</span></div>
+          <div><b>Математические игры</b><span>Игровые задания, чтобы детям было интересно тренироваться</span></div>
+          <div><b>Диагностика и упражнения</b><span>Определение уровня ребёнка и адаптивная практика под него</span></div>
+          <div><b>Отчёты для родителей</b><span>Прогресс ребёнка видно без звонков репетитору</span></div>
+          <div><b>CRM для клиента</b><span>Своя CRM на сервере клиента, вместо готовых решений</span></div>
+          <div><b>Этот сайт</b><span>Портфолио, которое вы сейчас читаете</span></div>
+        </div>
+        <div class="flow"><span>идея</span><i>→</i><span>промпт</span><i>→</i><span>код с AI</span><i>→</i><span>тест</span><i>→</i><span>запуск</span></div>
       </div>
     </div>
   </section>
@@ -245,6 +418,9 @@
       <a href="tel:+77765214894">+7 776 521 48 94</a>
       <a href="https://wa.me/77765214894" target="_blank" rel="noopener">WhatsApp</a>
       <a href="https://aisapa.kz/" target="_blank" rel="noopener">aisapa.kz</a>
+      <a href="https://www.instagram.com/shak1rt/" target="_blank" rel="noopener">Instagram @shak1rt</a>
+      <a href="https://www.instagram.com/aisapa_kz/" target="_blank" rel="noopener">Instagram @aisapa_kz</a>
+      <a href="files/IELTS_Writing_Portfolio.pdf" target="_blank" rel="noopener">IELTS эссе (PDF)</a>
     </div>
   </section>
 
